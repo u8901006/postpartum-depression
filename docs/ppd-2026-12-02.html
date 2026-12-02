@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>PPD Research Daily &middot; 產後憂鬱症研究文獻日報 &middot; 2026年12月2日</title>
+<meta name="description" content="2026年12月2日 產後憂鬱症研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root{--bg:#f6f1e8;--surface:#fffaf2;--line:#d8c5ab;--text:#2b2118;--muted:#766453;--accent:#8c4f2b;--accent-soft:#ead2bf;--card-bg:color-mix(in srgb,var(--surface) 92%,white)}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(circle at top,#fff6ea 0,var(--bg) 55%,#ead8c6 100%);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+  .container{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:60px 32px 80px}
+  header{display:flex;align-items:center;gap:16px;margin-bottom:52px;animation:fadeDown .6s ease both}
+  .logo{width:48px;height:48px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;box-shadow:0 4px 20px rgba(140,79,43,.25)}
+  .header-text h1{font-size:22px;font-weight:700;color:var(--text);letter-spacing:-.3px}
+  .header-meta{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;align-items:center}
+  .badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;letter-spacing:.3px}
+  .badge-date{background:var(--accent-soft);border:1px solid var(--line);color:var(--accent)}
+  .badge-count{background:rgba(140,79,43,.06);border:1px solid var(--line);color:var(--muted)}
+  .badge-source{background:transparent;color:var(--muted);font-size:11px;padding:0 4px}
+  .summary-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:28px 32px;margin-bottom:32px;box-shadow:0 20px 60px rgba(61,36,15,.06);animation:fadeUp .5s ease .1s both}
+  .summary-card h2{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--accent);margin-bottom:16px}
+  .summary-text{font-size:15px;line-height:1.8;color:var(--text)}
+  .section{margin-bottom:36px;animation:fadeUp .5s ease both}
+  .section-title{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;color:var(--text);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .section-icon{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;background:var(--accent-soft)}
+  .news-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:22px 26px;margin-bottom:12px;box-shadow:0 8px 30px rgba(61,36,15,.04);transition:background .2s,border-color .2s,transform .2s}
+  .news-card:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+  .news-card.featured{border-left:3px solid var(--accent)}
+  .news-card.featured:hover{border-color:var(--accent)}
+  .card-header{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .rank-badge{background:var(--accent);color:#fff7f0;font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px}
+  .emoji-icon{font-size:18px}
+  .card-header-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .emoji-sm{font-size:14px}
+  .news-card h3{font-size:15px;font-weight:600;color:var(--text);margin-bottom:8px;line-height:1.5}
+  .journal-source{font-size:12px;color:var(--accent);margin-bottom:8px;opacity:.8}
+  .news-card p{font-size:13.5px;line-height:1.75;color:var(--muted)}
+  .card-footer{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .tag{padding:2px 9px;background:var(--accent-soft);border-radius:999px;font-size:11px;color:var(--accent)}
+  .news-card a{font-size:12px;color:var(--accent);text-decoration:none;opacity:.7;margin-left:auto}
+  .news-card a:hover{opacity:1}
+  .utility-high{color:#5a7a3a;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(90,122,58,.1);border-radius:4px}
+  .utility-mid{color:#9f7a2e;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(159,122,46,.1);border-radius:4px}
+  .utility-low{color:var(--muted);font-size:11px;font-weight:600;padding:2px 8px;background:rgba(118,100,83,.08);border-radius:4px}
+  .utility-sm{font-size:10px}
+  .pico-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:12px;background:rgba(255,253,249,.8);border-radius:14px;border:1px solid var(--line)}
+  .pico-item{display:flex;gap:8px;align-items:baseline}
+  .pico-label{font-size:10px;font-weight:700;color:#fff7f0;background:var(--accent);padding:2px 6px;border-radius:4px;flex-shrink:0}
+  .pico-text{font-size:12px;color:var(--muted);line-height:1.4}
+  .keywords-section{margin-bottom:36px}
+  .keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .keyword{padding:5px 14px;background:var(--accent-soft);border:1px solid var(--line);border-radius:20px;font-size:12px;color:var(--accent);cursor:default;transition:background .2s}
+  .keyword:hover{background:rgba(140,79,43,.18)}
+  .topic-section{margin-bottom:36px}
+  .topic-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .topic-name{font-size:13px;color:var(--muted);width:100px;flex-shrink:0;text-align:right}
+  .topic-bar-bg{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+  .topic-bar{height:100%;background:linear-gradient(90deg,var(--accent),#c47a4a);border-radius:4px;transition:width .6s ease}
+  .topic-count{font-size:12px;color:var(--accent);width:24px}
+  .links-banner{margin-top:48px;animation:fadeUp .5s ease .4s both}
+  .links-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .link-card{display:flex;align-items:center;gap:14px;padding:18px 20px;background:var(--card-bg);border:1px solid var(--line);border-radius:24px;text-decoration:none;color:var(--text);transition:all .2s;box-shadow:0 8px 30px rgba(61,36,15,.04)}
+  .link-card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+  .link-icon{font-size:28px;flex-shrink:0}
+  .link-info{flex:1}
+  .link-title{font-size:14px;font-weight:700;color:var(--text)}
+  .link-desc{font-size:11px;color:var(--muted);margin-top:2px}
+  .link-arrow{font-size:18px;color:var(--accent);font-weight:700}
+  footer{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;animation:fadeUp .5s ease .5s both}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--accent)}
+  @keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+  @media(max-width:700px){.container{padding:36px 18px 60px}.summary-card,.news-card{padding:20px 18px}.pico-grid{grid-template-columns:1fr}.topic-name{width:70px;font-size:11px}footer{flex-direction:column;gap:6px;text-align:center}.links-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🤱</div>
+    <div class="header-text">
+      <h1>PPD Research Daily &middot; 產後憂鬱症研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月2日</span>
+        <span class="badge badge-count">📊 17 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻涵蓋從分子機制到公共衛生的廣泛議題，亮點在於多篇高影響力研究同步發表：包含母乳胞外囊泡跨代傳遞機制的突破性發現（Cell Metabolism）、CBT療效的最新荟萃分析、全國性自殺風險分層模型、以及AI預測模型與環境風險因子研究，展現PPD研究從機制探索邁向精準醫學與實證臨床應用的趨勢。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#1</span>
+    <span class="emoji-icon">🧬</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>產後憂鬱相關母乳胞外囊泡媒介跨代神經發育受損機制</h3>
+  <p class="journal-source">Cell Metabolism &middot; Postnatal depression-associated breastmilk extracellular vesicles mediate intergenerational effects on offspring neurodevelopment</p>
+  <p>發現母乳中小胞外囊泡(sEVs)攜帶特定miRNA（如miR-219a-5p）可穿越血腦屏障抑制後代海馬齒狀回新生神經元成熟，導致認知缺陷與憂鬱樣行為，證實母乳為母體心理狀態跨代傳遞的關鍵媒介。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">產後憂鬱症小鼠模型及其後代、人類PND母乳樣本</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">母乳sEVs給藥 / 交叉哺乳實驗</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">健康對照組母乳sEVs、載體對照</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">後代海馬新生神經元成熟度、認知行為測試、mGluR8/SuM-DG迴路功能、人類母乳miRNA表達谱</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">神經科學</span><span class="tag">母嬰關係</span><span class="tag">嬰兒發展</span><span class="tag">生物標記</span><span class="tag">母乳哺餵</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42945969/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#2</span>
+    <span class="emoji-icon">🧠</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>針對產後憂鬱症認知行為療法療效的系統性回顧與荟萃分析</h3>
+  <p class="journal-source">Psychiatry Research &middot; Effectiveness of cognitive behavioral therapy for postpartum depression: a systematic review and meta-analysis</p>
+  <p>最新荟萃分析量化CBT對PPD的整體療效，評估不同傳遞形式（面對面、網路、團體）的真實世界表現，為臨床指南推薦一線心理治療提供最高等級證據。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">確診或篩檢陽性產後憂鬱症婦女</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">認知行為療法（各種傳遞形式）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">照護如常、等候名單、藥物治療、其他心理治療</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">憂鬱症狀嚴重度（EPDS/BDI等）、緩解率、功能性改善、療療效持久性</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">心理治療</span><span class="tag">系統性回顧</span><span class="tag">公共衛生</span><span class="tag">數位介入</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42810280/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#3</span>
+    <span class="emoji-icon">🛡️</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>圍產期憂鬱症患者自殺行為風險因子與分層模型：全國隊列研究</h3>
+  <p class="journal-source">European Psychiatry &middot; Risk factors for suicidal behavior among patients diagnosed with perinatal depression: A nationwide cohort study</p>
+  <p>利用瑞典全國登記資料（2006-2021）建立圍產期憂鬱診斷後自殺行為的風險分層模型，整合人口學、生活型態與臨床因子，識別極高風險亞群以利精準防治。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">首次被診斷圍產期憂鬱症女性（全國隊列）</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">風險因子評估與分層模型建構</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未發生自殺行為者 vs. 發生自殺行為者</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">自殺行為發生率、風險因子危險比、預測模型C-index/校準度</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">流行病學</span><span class="tag">篩檢與診斷</span><span class="tag">公共衛生</span><span class="tag">護理與助產</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43121235/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#4</span>
+    <span class="emoji-icon">🤖</span>
+    <span class="utility-mid">中實用性</span>
+  </div>
+  <h3>基於臨床特徵分組的FT-Transformer預測產後憂鬱風險：縱向隊列研究</h3>
+  <p class="journal-source">Psychiatry Research &middot; Clinical feature grouping-based FT-Transformer for postpartum depression risk prediction: a longitudinal cohort study in perinatal women</p>
+  <p>創新應用FT-Transformer深度學習架構結合臨床變項分組結構（人格、生化、心理量表），在1138名產婦隊列中實現優於傳統模型的PPD早期預測（AUC顯著提升）。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">產前至產後縱向追蹤之1138名女性</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">FT-Transformer機器學習模型（整合EPQ、BDI、生化指標等分組特徵）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統邏輯斯迴歸、隨機森林、XGBoost等基準模型</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">PPD發生預測準確度（AUC、敏感度、特異度）、關鍵預測變項重要性排序</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">篩檢與診斷</span><span class="tag">數位介入</span><span class="tag">流行病學</span><span class="tag">生物標記</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42810281/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#5</span>
+    <span class="emoji-icon">🌫️</span>
+    <span class="utility-mid">中實用性</span>
+  </div>
+  <h3>孕期超微細顆粒物暴露與產後憂鬱篩檢陽性關聯：上海前瞻性隊列</h3>
+  <p class="journal-source">Environmental Pollution &middot; Prenatal exposure to ultrafine particles and positive screening for postpartum depression: a prospective pregnancy cohort in Shanghai, China</p>
+  <p>2647名孕婦隊列證實孕期全程及特定孕期（第2、3孕期）暴露於超微細顆粒物(UFPs)顯著增加產後憂鬱風險（每IQR增量aOR 1.18-1.22），凸顯空氣污染為可修飾環境風險因子。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">上海兩中心前瞻性懷孕隊列2647名女性</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">居住地孕期各階段UFPs/PM2.5暴露評估（高解析時空模型）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">低暴露組 vs. 高暴露組（連續變量分析）</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">產後6-10週EPDS ≥13篩檢陽性率、暴露-反應關係、敏感窗口期分析</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">流行病學</span><span class="tag">環境風險</span><span class="tag">公共衛生</span><span class="tag">跨文化研究</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42869371/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#6</span>
+    <span class="emoji-icon">📋</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>菲律賓大規模社區樣本愛丁堡產後憂鬱量表心理測驗特性驗證</h3>
+  <p class="journal-source">International Journal of Gynaecology and Obstetrics &middot; Psychometric properties of the Edinburgh postnatal depression scale in a large-scale community-based perinatal sample in the Philippines</p>
+  <p>在1025名菲律賓圍產期女性（含流產/死產群）中驗證EPDS結構效度、信度與最佳切點，發現產後婦女最佳切點為≥10（較國際標準≥13低），強調跨文化校準重要性。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">菲律賓社區圍產期女性1025名（懷孕、產後、流產/死產）</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">EPDS施測與心理測驗分析（CFA、IRT、ROC曲線）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同圍產期階段、不同文化脈絡下之切點比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">因子結構、Cronbach's α、各亞群最佳切點、敏感度/特異度、測量不變性</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">篩檢與診斷</span><span class="tag">跨文化研究</span><span class="tag">公共衛生</span><span class="tag">護理與助產</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42423130/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#7</span>
+    <span class="emoji-icon">🤱</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>產後疼痛與憂鬱症狀雙重體驗：質性研究探討自我照顧與嬰兒照顧干擾</h3>
+  <p class="journal-source">Canadian Journal of Nursing Research &middot; The Dual Experience of Postpartum Pain and Depressive Symptoms: A Qualitative Study</p>
+  <p>質性訪談揭示產後疼痛與憂鬱症狀交互加劇，共同削弱新手父母的功能、自我照顧與嬰兒照顧能力，指出護理師評估需整合疼痛-情緒雙軸面向。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">經歷產後疼痛與憂鬱症狀之新手父母</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">深度半結構式訪談與主題分析</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">疼痛單獨/憂鬱單獨/雙重共存之體驗差異</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">功能受損主題、自我照顧障礙、嬰兒照顧困難、所需醫療資源與支持類型</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">護理與助產</span><span class="tag">心理治療</span><span class="tag">母嬰關係</span><span class="tag">自我照顧</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42585538/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#8</span>
+    <span class="emoji-icon">📱</span>
+    <span class="utility-mid">中實用性</span>
+  </div>
+  <h3>螢幕時間、睡眠品質與產後憂鬱症狀關聯：南印度醫學中心橫斷研究</h3>
+  <p class="journal-source">BMJ Open &middot; Association between screen time, sleep quality and postpartum depressive symptoms: a cross-sectional study in a South Indian tertiary-care hospital</p>
+  <p>印度產婦研究發現螢幕時間較長、睡眠品質較差與產後憂鬱症狀嚴重度呈正相關，提示數位生活型態與睡眠衛生為可介入的生活風險因子。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">南印度醫學中心產後婦女</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">螢幕時間、睡眠品質（PSQI）與憂鬱症狀（EPDS）問卷評估</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">低/高螢幕時間組、良好/不良睡眠組之症狀嚴重度比較</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">EPDS分數、相關分析、中介效應（睡眠是否中介螢幕時間效應）</span></div>
+</div>
+  <div class="card-footer">
+    <span class="tag">睡眠醫學</span><span class="tag">營養與生活方式</span><span class="tag">數位介入</span><span class="tag">跨文化研究</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43119684/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+  </div>
+</div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">💊</span>
+    <span class="utility-high utility-sm">高</span>
+  </div>
+  <h3>懷孕第3期使用SSRIs與陰道分娩產出關聯：瑞典登記研究</h3>
+  <p class="journal-source">Journal of Psychosomatic Obstetrics and Gynaecology</p>
+  <p>分析40萬例陰道分娩，評估孕晚期SSRIs處方對母體產後出血、胎兒窘迫等產科結果的影響，為藥物風險效益諮詢提供真實世界數據。</p>
+  <div class="card-footer">
+    <span class="tag">藥物治療</span><span class="tag">流行病學</span><span class="tag">公共衛生</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42993173/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">🔬</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>產後快樂缺失的神經發炎與多巴胺機制綜述</h3>
+  <p class="journal-source">Biological Psychiatry Global Open Science</p>
+  <p>綜述產後生物適應（睡眠剝奪、壓力、激素、免疫重塑）如何透過神經發炎干擾多巴胺獎賞迴路導致快樂缺失，提出靶向發炎/多巴胺的治療新方向。</p>
+  <div class="card-footer">
+    <span class="tag">神經科學</span><span class="tag">生物標記</span><span class="tag">藥物治療</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43034850/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">🐭</span>
+    <span class="utility-low utility-sm">低</span>
+  </div>
+  <h3>早期生命母體分離誘導公鼠焦慮行為：齒狀回神經發生減少與海馬發炎重塑</h3>
+  <p class="journal-source">Brain Research</p>
+  <p>動物模型證實早期母體分離導致公鼠（非母鼠）海馬神經發生減少、神經發炎與焦慮行為，揭示早期逆境經驗的性別差異神經機制。</p>
+  <div class="card-footer">
+    <span class="tag">神經科學</span><span class="tag">嬰兒發展</span><span class="tag">動物模型</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42829062/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">👁️</span>
+    <span class="utility-low utility-sm">低</span>
+  </div>
+  <h3>懷孕期間眼球運動速度與內源性神經類固醇變化：前瞻性隊列</h3>
+  <p class="journal-source">Annals of Medicine</p>
+  <p>探討孕期至產後眼跳速度(SEV)與阿洛孕酮素等神經類固醇動態關聯，嘗試建立非侵入性生理指標追蹤圍產期神經內分泌狀態。</p>
+  <div class="card-footer">
+    <span class="tag">神經科學</span><span class="tag">生物標記</span><span class="tag">流行病學</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43116935/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">🏥</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>長期產前住院孕婦心理痛苦前瞻性觀察研究</h3>
+  <p class="journal-source">European Journal of Obstetrics, Gynecology, and Reproductive Biology</p>
+  <p>義大利研究118名長期住院孕婦，發現高比例憂鬱焦慮症狀，並識別臨床產科與心理社會風險因子，呼籲住院期間常規心理衛生篩檢。</p>
+  <div class="card-footer">
+    <span class="tag">篩檢與診斷</span><span class="tag">護理與助產</span><span class="tag">公共衛生</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42863340/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">😷</span>
+    <span class="utility-low utility-sm">低</span>
+  </div>
+  <h3>COVID-19大流行前後產婦情緒、自尊與風險感知縱向分析</h3>
+  <p class="journal-source">JMIR Formative Research</p>
+  <p>比較疫情前後產婦情緒狀態、自尊與風險感知變化，探討公共衛生危機對易感族群心理調適的綜合影響。</p>
+  <div class="card-footer">
+    <span class="tag">跨文化研究</span><span class="tag">流行病學</span><span class="tag">社會文化因素</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43118338/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">📩</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>理論導向SMS簡訊庫促進產後心理健康：共同設計研究</h3>
+  <p class="journal-source">JMIR Formative Research</p>
+  <p>採用共同設計與行為改變理論開發通用產後SMS干預內容庫，著重促進心理健康而非單純預防疾病，為可擴展數位干預奠基。</p>
+  <div class="card-footer">
+    <span class="tag">數位介入</span><span class="tag">心理治療</span><span class="tag">公共衛生</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43118396/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">🌍</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>索馬利蘭伯拉馬產後憂鬱症狀與母嬰照護連續性心理社會因素</h3>
+  <p class="journal-source">Global Health Action</p>
+  <p>索馬利蘭社區研究442名產婦，分析配偶支持、醫療可及性等結構性因素與PPD症狀及照護連續性完成度的關聯，補充低資源設定實證。</p>
+  <div class="card-footer">
+    <span class="tag">跨文化研究</span><span class="tag">公共衛生</span><span class="tag">社會文化因素</span><span class="tag">伴侶與家庭</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42841544/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">🩺</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>高血壓疾病孕婦孕期與產後功能、焦慮憂鬱比較：WOICE評估</h3>
+  <p class="journal-source">International Journal of Gynaecology and Obstetrics</p>
+  <p>巴西研究應用WOICE工具評估高血壓孕婦產前產後功能狀態與心理症狀，發現產後功能改善但心理症狀持續，凸顯高風險族群需持續追蹤。</p>
+  <div class="card-footer">
+    <span class="tag">篩檢與診斷</span><span class="tag">護理與助產</span><span class="tag">公共衛生</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42402898/" target="_blank" rel="noopener">PubMed &rarr;</a>
+  </div>
+</div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div><div class="topic-row">
+  <span class="topic-name">神經科學</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+  <span class="topic-count">4</span>
+</div><div class="topic-row">
+  <span class="topic-name">篩檢與診斷</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+  <span class="topic-count">4</span>
+</div><div class="topic-row">
+  <span class="topic-name">心理治療</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:75%"></div></div>
+  <span class="topic-count">3</span>
+</div><div class="topic-row">
+  <span class="topic-name">流行病學</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:75%"></div></div>
+  <span class="topic-count">3</span>
+</div><div class="topic-row">
+  <span class="topic-name">公共衛生</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:75%"></div></div>
+  <span class="topic-count">3</span>
+</div><div class="topic-row">
+  <span class="topic-name">跨文化研究</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:75%"></div></div>
+  <span class="topic-count">3</span>
+</div><div class="topic-row">
+  <span class="topic-name">母嬰關係</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">2</span>
+</div><div class="topic-row">
+  <span class="topic-name">嬰兒發展</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">2</span>
+</div><div class="topic-row">
+  <span class="topic-name">生物標記</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">2</span>
+</div><div class="topic-row">
+  <span class="topic-name">數位介入</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">2</span>
+</div><div class="topic-row">
+  <span class="topic-name">護理與助產</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">2</span>
+</div><div class="topic-row">
+  <span class="topic-name">藥物治療</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">母乳哺餵</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">睡眠醫學</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">營養與生活方式</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">系統性回顧</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">社會文化因素</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">伴侶與家庭</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-name">環境風險</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+  <span class="topic-count">1</span>
+</div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">跨代傳遞</span><span class="keyword">母乳胞外囊泡</span><span class="keyword">認知行為療法</span><span class="keyword">自殺風險分層</span><span class="keyword">機器學習預測</span><span class="keyword">環境風險因子</span><span class="keyword">跨文化篩檢</span><span class="keyword">疼痛情緒共病</span><span class="keyword">生活型態干預</span><span class="keyword">神經發炎機制</span></div></div>
+
+  <div class="links-banner">
+    <div class="links-grid">
+      <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+        <span class="link-icon">🏥</span>
+        <span class="link-info">
+          <span class="link-title">李政洋身心診所</span>
+          <span class="link-desc">診所首頁</span>
+        </span>
+        <span class="link-arrow">&rarr;</span>
+      </a>
+      <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+        <span class="link-icon">📰</span>
+        <span class="link-info">
+          <span class="link-title">訂閱電子報</span>
+          <span class="link-desc">最新衛教資訊</span>
+        </span>
+        <span class="link-arrow">&rarr;</span>
+      </a>
+      <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank" rel="noopener">
+        <span class="link-icon">☕</span>
+        <span class="link-info">
+          <span class="link-title">Buy Me a Coffee</span>
+          <span class="link-desc">支持本研究計畫</span>
+        </span>
+        <span class="link-arrow">&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3-ultra-550b-a55b</span>
+    <span><a href="https://github.com/u8901006/postpartum-depression">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
