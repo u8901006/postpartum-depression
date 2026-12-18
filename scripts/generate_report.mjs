@@ -6,7 +6,9 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const API_BASE = 'https://integrate.api.nvidia.com/v1';
-const MODEL_CHAIN = ['nvidia/nemotron-3-ultra-550b-a55b'];
+// nemotron-3-ultra-550b-a55b alone kept timing out before sending headers
+// (Node fetch gives up after 5 minutes), so try the faster lightning model first.
+const MODEL_CHAIN = ['nvidia/nemotron-3.5-lightning-30b-a3b', 'nvidia/nemotron-3-ultra-550b-a55b'];
 
 const PPD_TAGS = [
   '篩檢與診斷', '藥物治療', '心理治療', '神經科學', '生物標記',
